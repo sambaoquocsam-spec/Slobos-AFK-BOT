@@ -6,7 +6,7 @@
     "type": "offline"
   },
   "server": {
-    "ip": "minigaming113.aternos.me:43385",
+    "ip": "minigaming113.aternos.me",
     "port": 43385,
     "version": "26.2"
   },
